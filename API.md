@@ -13,7 +13,7 @@ Here is a simplified version of the file:
     <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
 </head>
 <body class="harBody">
-    <div id="content" version="test"></div>
+    <div id="content" version="@VERSION@"></div>
     <script src="scripts/jquery.js"></script>
     <script data-main="scripts/harViewer" src="scripts/require.js"></script>
     <link rel="stylesheet" href="css/harViewer.css" type="text/css"/>
@@ -24,7 +24,7 @@ Here is a simplified version of the file:
 * `<div id="content">` element contains entire HAR Viewer UI
 * `scripts/jquery.js` includes JQuery.
 * `scripts/require.js` includes RequireJS. The _scripts/harViewer_ module is automatically loaded. This module represents the entire application.
-* `VERSION@` is dynamically replaced by the current version number during the [http://code.google.com/p/harviewer/wiki/Installation build] process.
+* `@VERSION@` is dynamically replaced by the current version number during the [build](https://github.com/janodvarko/harviewer/wiki/Installation) process.
 
 
 It is possible to registers an event listener to the `content` element and perform various customization of the UI at the right moment. There are following events you can handle.
@@ -51,7 +51,7 @@ See following example that shows how to register a listener.
 ```
 
 # Application Object
-Most of the APIs described below require access to the main application object _HARView_ (defined in [http://code.google.com/p/harviewer/source/browse/trunk/webapp/scripts/harViewer.js harViewer.js]). There are two ways how to get reference to the object.
+Most of the APIs described below require access to the main application object _HARView_ (defined in [harViewer.js](https://github.com/janodvarko/harviewer/blob/master/webapp/scripts/harViewer.js). There are two ways how to get reference to the object.
 
 Handle an existing event and use passed _event_ object.
 
@@ -84,7 +84,6 @@ $("#content").bind("onViewerPreInit", function(event)
     viewer.removeTab("Schema");
 });
 ```
-
 
 # Hide Tab Bar
 In order to make the viewer easier to use for the end user we might want to hide the entire tab bar (the area where tab labels are displayed) and show only preview of HAR logs.
@@ -124,7 +123,6 @@ $("#content").bind("onViewerPreInit", function(event)
     preview.toolbar.removeButton("clear");
 });
 ```
-
 
 # Timeline & Statistics
 In order to control visibility of a page _timeline_ and _statistics_ you can use following APIs:
@@ -258,7 +256,7 @@ $("#content").bind("onViewerInit", function(event)
 });
 ```
 
-The first argument specifies list of column IDs separated by a space (see [available columns](http://code.google.com/p/harviewer/source/browse/trunk/webapp/scripts/preview/requestList.js#51)). The second argument says whether touching cookies should be avoided.
+The first argument specifies list of column IDs separated by a space (see [available columns](https://github.com/janodvarko/harviewer/blob/master/webapp/scripts/preview/requestList.js#L51)). The second argument says whether touching cookies should be avoided.
 
 
 # Feedback
