@@ -8,10 +8,10 @@ Use this page to learn about changes in HAR Viewer releases. For complete summar
 ### HAR Viewer 2.0.14
 * Column customization in the Preview tab.
 * Support for search within HAR log in the DOM tab. 
-* New [Customization cookies]()
+* New [Customization cookies](https://github.com/janodvarko/harviewer/wiki/Customization#cookies)
 
 ### HAR Viewer 2.0.13
-* Support for embedding of HAR preview in a web page, see [HAR Preview Embedding]().
+* Support for embedding of HAR preview in a web page, see [HAR Preview Embedding](https://github.com/janodvarko/harviewer/wiki/Customization#har-preview-embedding).
 
 ### HAR Viewer 2.0.12
 * New API for loading HAR files, see [Loading HAR Files](https://github.com/janodvarko/harviewer/wiki/API#loading-har-files) docs.
