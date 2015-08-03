@@ -1,4 +1,4 @@
-# Extension API
+### Extension API
 HAR Viewer provides APIs that can be used to customize viewer's UI. For example, you can remove default application tabs or toolbar buttons that are not necessary for your needs.
 
 The customization can be done within index.php. This file represents the entry point of the HAR Viewer application.
@@ -50,7 +50,7 @@ See following example that shows how to register a listener.
 </body>
 ```
 
-# Application Object
+### Application Object
 Most of the APIs described below require access to the main application object _HARView_ (defined in [harViewer.js](https://github.com/janodvarko/harviewer/blob/master/webapp/scripts/harViewer.js). There are two ways how to get reference to the object.
 
 Handle an existing event and use passed _event_ object.
@@ -70,7 +70,7 @@ var viewer = document.getElementById("content").repObject;
 ```
 
 
-# Removing Unnecessary Tabs
+### Removing Unnecessary Tabs
 Some of the application's tabs (such as _Home_, About, etc.) are not always necessary in production releases. Following example shows how we can remove them.
 
 ```
@@ -85,7 +85,7 @@ $("#content").bind("onViewerPreInit", function(event)
 });
 ```
 
-# Hide Tab Bar
+### Hide Tab Bar
 In order to make the viewer easier to use for the end user we might want to hide the entire tab bar (the area where tab labels are displayed) and show only preview of HAR logs.
 
 Following example removes all tabs except of _Preview_ and hides the 
@@ -108,7 +108,7 @@ $("#content").bind("onViewerPreInit", function(event)
 });
 ```
 
-# Remove Toolbar Buttons
+### Remove Toolbar Buttons
 Similarly to tabs, you can also remove existing toolbar buttons. Again, see an example that removes _Download_ and _Clear_ buttons from the _Preview_ tab.
 
 ```
@@ -124,7 +124,7 @@ $("#content").bind("onViewerPreInit", function(event)
 });
 ```
 
-# Timeline & Statistics
+### Timeline & Statistics
 In order to control visibility of a page _timeline_ and _statistics_ you can use following APIs:
 
 ```
@@ -141,7 +141,7 @@ $("#content").bind("onViewerPreInit", function(event)
 });
 ```
 
-# Custom Page Timings
+### Custom Page Timings
 _Available since HAR Viewer 2.0.8_
 
 Timings of events related to the page load such as _onLoad_ and _DOMContentLoaded_ events are displayed as vertical lines drawn over network requests. Following example shows how to append new timings coming from HAR custom fields (see _Custom Fields_ in HAR 1.2 spec).
@@ -193,7 +193,7 @@ An example of a custom CSS class that changes the default color:
 </style>
 ```
 
-# Loading HAR Files
+### Loading HAR Files
 _Available since HAR Viewer 2.0.12_
 
 Apart from specifying a HAR file in the URL, you can also load it manually using `loadHar` method.
@@ -240,7 +240,7 @@ $("#content").bind("onPreviewInit", function(event)
 });
 ```
 
-# Request Column Customization
+### Request Column Customization
 _Available since HAR Viewer 2.0.15_
 
 List of visible columns used in HAR timeline waterfall graph can be customized through a cookie: _previewCols_ or through API.
@@ -259,5 +259,5 @@ $("#content").bind("onViewerInit", function(event)
 The first argument specifies list of column IDs separated by a space (see [available columns](https://github.com/janodvarko/harviewer/blob/master/webapp/scripts/preview/requestList.js#L51)). The second argument says whether touching cookies should be avoided.
 
 
-# Feedback
+### Feedback
 Do you need more? Please [create a report](https://github.com/janodvarko/harviewer/issues).
